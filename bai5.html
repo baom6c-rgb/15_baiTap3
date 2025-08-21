@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title> Ngôi sao và chòm sao</title>
+</head>
+<body>
+<script>
+    let stars = ["Polaris", "Aldebaran", "Deneb", "Vega", "Altair", "Dubhe", "Regulus"];
+    let constellations = ["Ursa Minor", "Taurus", "Cygnus", "Lyra", "Aquila", "Ursa Major", "Leo"];
+
+    function findConstellation(starName) {
+        for (let i = 0; i < stars.length; i++) {
+            if (stars[i].toLowerCase() === starName.toLowerCase()) {
+                return constellations[i];
+            }
+        }
+        return null;
+    }
+
+    let inputStar = prompt("Nhập tên ngôi sao cần tìm :");
+
+    if (inputStar !== null) {
+        let constellation = findConstellation(inputStar);
+
+        if (constellation) {
+            document.write("Ngôi sao <b>" + inputStar + "</b> thuộc chòm sao: <b>" + constellation + "</b>");
+        } else {
+            document.write("Không tìm thấy thông tin về ngôi sao: <b>" + inputStar + "</b>");
+        }
+    } else {
+        document.write("Bạn đã hủy nhập dữ liệu.");
+    }
+</script>
+</body>
+</html>

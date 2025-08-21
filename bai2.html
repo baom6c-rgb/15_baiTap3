@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<p>Nhập số:</p>
+<input type="number" id="num" placeholder="Nhập số bất kỳ">
+<button onclick="showResult()">Tăng giá trị</button>
+
+<p id="result"></p>
+</body>
+</html>
+<script>
+    function increaseNumber(number) {
+        return number + 1;
+    }
+
+    function showResult() {
+        let valua = document.getElementById("num").value;
+        let number = parseInt(valua);
+         if (isNaN(number)) {
+             document.getElementById("result").innerText = "Vui long nhap lai";
+             return;
+         }
+          let result = increaseNumber(number);
+         document.getElementById("result").innerText = "Ket qua sau khi tang: " + result;
+
+    }
+
+</script>
